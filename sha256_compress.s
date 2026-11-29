@@ -1,7 +1,7 @@
 
 .text
 
-sha256:
+sha256algorithm:
     la t0, K
     la t2, H
    # load initial hash values
